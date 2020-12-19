@@ -1,8 +1,8 @@
 # Today we open BOARD source! 
 
-# 20201218! Bravo~~~**
+# 20201218! Bravo~~~ 
 
-![Board Logo](imgs/Board_Logo_handdraw2.png)
+![Board Logo](Board_Logo_handdraw2.png)
 
 # Core Team
 
@@ -24,7 +24,7 @@
 
 # Community Online Meeting
 
-[Community Meeting Schedule] (community-meeting-schedule)
+[Community Meeting Schedule](community-meeting-schedule)
 
 # Knowledge Base
 
