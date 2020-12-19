@@ -24,20 +24,20 @@
 
 # Community Online Meeting
 
-[Community Meeting Schedule] (Community meeting schedule)
+[Community Meeting Schedule] (community-meeting-schedule)
 
 # Knowledge Base
 
-[Coding Rules](coding-rules.md)  
+[Coding Rules](coding-rules)  
 
-[Tomcat Memory Settings](tomcat-container-memory-limit.md)  
+[Tomcat Memory Settings](tomcat-container-memory-limit)  
 
-[Board Helm Charts](board-helm-charts.md)  
+[Board Helm Charts](board-helm-charts)  
 
-[Admin Server Design](adminserver-init-process-design.md)
+[Admin Server Design](adminserver-init-process-design)
 
-[Board ports statement of situation](board-ports-statement-of-situation.md)
+[Board ports statement of situation](board-ports-statement-of-situation)
 
-[Iptables for docker and kubernetes](iptables-for-docker-and-kubernetes.md)
+[Iptables for docker and kubernetes](iptables-for-docker-and-kubernetes)
 
-[k8s api changes](k8s-api-changes.md)
+[k8s api changes](k8s-api-changes)
