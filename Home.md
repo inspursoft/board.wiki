@@ -2,7 +2,7 @@
 
 # 20201218! Bravo~~~**
 
-![Board Logo](imgs/Board_Logo_handdraw2.png)
+![Board Logo](Board_Logo_handdraw2.png)
 
 # Core Team
 
