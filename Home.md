@@ -24,7 +24,7 @@
 
 # Community Online Meeting
 
-[Community Meeting Schedule] (community-meeting-schedule)
+[Community Meeting Schedule](community-meeting-schedule)
 
 # Knowledge Base
 
