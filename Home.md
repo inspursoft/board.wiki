@@ -1,8 +1,8 @@
-Today we open BOARD source! 
+# Today we open BOARD source! 
 
-**20201218! Bravo~~~**
+# 20201218! Bravo~~~**
 
-![Board_Logo_handdraw2](imgs/Board_Logo_handdraw2.png)
+![Board Logo](imgs/Board_Logo_handdraw2.png)
 
 # Core Team
 
@@ -26,18 +26,18 @@ Today we open BOARD source!
 
 [Community Meeting Schedule] (Community meeting schedule)
 
-# Knowledge Base 
+# Knowledge Base
 
-[Coding Rules] (Coding rules)  
+[Coding Rules](coding-rules.md)  
 
-[Tomcat Memory Settings] (Tomcat container memory limit)  
+[Tomcat Memory Settings](tomcat-container-memory-limit.md)  
 
-[Board Helm Charts] (Board helm charts)  
+[Board Helm Charts](board-helm-charts.md)  
 
-[Admin Server Design] (Adminserver init process design)
+[Admin Server Design](adminserver-init-process-design.md)
 
-[Board ports statement of situation] (Board ports statement of situation)
+[Board ports statement of situation](board-ports-statement-of-situation.md)
 
-[Iptables for docker and kubernetes] (Iptables for docker and kubernetes)
+[Iptables for docker and kubernetes](iptables-for-docker-and-kubernetes.md)
 
-[k8s api changes] (k8s api changes)
+[k8s api changes](k8s-api-changes.md)
