@@ -1,6 +1,6 @@
 # Today we open BOARD source! 
 
-# 20201218! Bravo~~~**
+# 20201218! Bravo~~~ 
 
 ![Board Logo](Board_Logo_handdraw2.png)
 
