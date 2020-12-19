@@ -1,1 +1,1 @@
-[k8s api changes v1.15-v1.17] (k8s api changes/v1.15-v1.17)
+[k8s api changes v1.15-v1.17](k8s-api-changes/v1.15-v1.17)
