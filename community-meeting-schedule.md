@@ -16,5 +16,13 @@ Meeting password: 123456
 
 |      Scheduled Time    |   Holder   |  Attendees   |     Conf Recording   |                 Main Topic              |  Followup  |
 |------------------------|--------------|--------------|----------------------|-----------------------------------------|-----------|
-|20200106| @huay | ||  | |
+|20200414| @yhua123 | |[Meeting_Notes_20200414](placeholder)| Release Board 7.0 and prepare rel 7.1, Board for Edge, Board on Kubernetes, Board ARM installer, Core team announcement  | |
+|20200512| @yhua123 | |[Meeting_Notes_20200512](placeholder)| Review Admin Server, Collector/ Gogs replacement, edge poc preparation  | |
+|20200609| @yhua123 | |[Meeting_Notes_20200609](placeholder)| Edge POC status, move Board to K8s, Gogs->Gitlab, promuthus collector, edge ARM package supporting  | |
+|20200714| @yhua123 | |[Meeting_Notes_20200714](placeholder)|Release 7.3 pospond to July 16th, UI console security, all in kubernetes, Edge POC and VM support  | |
+|20200811| @yhua123 | |[Meeting_Notes_20200811](placeholder)|Release 7.3, gogs->gitlab, collector->Prometheus Edge ARM support  | |
+|20200908| @yhua123 | |[Meeting_Notes_20200908](placeholder)|Edge POC, all in kubernetes technical varify, update kubernetes to 18 discussion  | |
+|20201110| @luotian-guthub  | |[Meeting_Notes_20201110](placeholder)|Fix security issue, GPU support, all in Kubernetes coding status update   | |
+|20201209| @luotian-guthub  | |[placeholder](placeholder)|   | |
+|20210106| @luotian-guthub  | |coming soon|   | |
 
