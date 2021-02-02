@@ -24,8 +24,9 @@ Meeting password: 123456
 |20200908| @yhua123 | |[Meeting_Notes_20200908](placeholder)|Edge POC, all in kubernetes technical varify, update kubernetes to 18 discussion  | |
 |20201110| @luotian-guthub  | |[Meeting_Notes_20201110](placeholder)|Fix security issue, GPU support, all in Kubernetes coding status update   | |
 |20201209| @luotian-guthub  | |[placeholder](placeholder)|   | |
-|20210106 10:00| @luotian-guthub  | |coming soon|   | |
+|20210106 10:00| @luotian-guthub  | |open board|   | |
 |20210203 10:00| @luotian-guthub  | |coming soon|   | |
 |20210303 10:00| @luotian-guthub  | |coming soon|   | |
 |20210407 10:00| @luotian-guthub  | |coming soon|   | |
+|20210505 10:00| @luotian-guthub  | |coming soon|   | |
 
