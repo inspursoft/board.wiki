@@ -25,8 +25,8 @@ Meeting password: 123456
 |20201110| @luotian-guthub  | |[Meeting_Notes_20201110](placeholder)|Fix security issue, GPU support, all in Kubernetes coding status update   | |
 |20201209| @luotian-guthub  | |[placeholder](placeholder)|   | |
 |20210106 10:00| @luotian-guthub  | |open board|   | |
-|20210203 10:00| @luotian-guthub  | |Board CICD|   | |
-|20210303 10:00| @luotian-guthub  | |Board components deployed in K8s|   | |
+|20210203 10:00| @luotian-guthub  | |Board CICD|  Board CICD | |
+|20210303 10:00| @luotian-guthub  | |Board components deployed in K8s|  Board components deployed in K8s | |
 |20210407 10:00| @luotian-guthub  | |coming soon|   | |
 |20210505 10:00| @luotian-guthub  | |coming soon|   | |
 
