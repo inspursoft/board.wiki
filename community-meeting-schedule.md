@@ -2,9 +2,9 @@
 
 We have monthly Board community conference calls Zoom. We will use this meetings to communicate updates to the project, listen to feedback from the Board community, and also collect requirements/use cases for new features. Sometimes, we may also host adhoc meetings with a specific agenda. Use the calendar link below to add the recurring meetings to your calendar.
 
-**Meeting Link**: [https://zoom.us/j/96741810931?pwd=akFxVW05NG9GekJDdTBJeUpNc3dHQT09](https://zoom.us/j/96741810931?pwd=akFxVW05NG9GekJDdTBJeUpNc3dHQT09)
+**Meeting Link**: [https://us05web.zoom.us/j/81639324336?pwd=akRkb2VVSytBUGlXeXp0MkxYS29lZz09](https://us05web.zoom.us/j/81639324336?pwd=akRkb2VVSytBUGlXeXp0MkxYS29lZz09)
 
-Meeting number: 967 4181 0931
+Meeting number: 816 3932 4336
 
 Meeting password: 123456  
 
@@ -27,6 +27,6 @@ Meeting password: 123456
 |20210106 10:00| @luotian-guthub  | |open board|   | |
 |20210203 10:00| @luotian-guthub  | |Board CICD|  Board CICD | |
 |20210303 10:00| @luotian-guthub  | |Board components deployed in K8s|  Board components deployed in K8s | |
-|20210407 10:00| @luotian-guthub  | |coming soon|   | |
-|20210505 10:00| @luotian-guthub  | |coming soon|   | |
+|20210414 10:00| @luotian-guthub  | |coming soon|   | |
+|20210512 10:00| @luotian-guthub  | |coming soon|   | |
 
