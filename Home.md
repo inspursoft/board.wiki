@@ -10,8 +10,8 @@
 |----------|----------|----------|----------|
 |Secretary General|Tim Luo |luotian@inspur.com||
 |Code Reviewer|George Wang| wangkun_lc@inspur.com||
-| |Zhang Hu|zhanghu01@inspur.com||
-|Adviser|Mrli|liyanqing@inspur.com|UI|
+| |Zhang Hu|zhang.hu5@21vianet.com||
+|Adviser|Mrli|li.yanqing@21vianet.com|UI|
 | |Sok Wei|wei_ting@inspur.com|Kubernetes|
 | |Robin Mao|maoze@inspur.com|Network/Storage|
 | |Gu Yingyan|guyingyan@inspur.com|Deployment|
