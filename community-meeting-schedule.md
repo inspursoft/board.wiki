@@ -28,5 +28,5 @@ Meeting password: 123456
 |20210203 10:00| @luotian-guthub  | |Board CICD|  Board CICD | |
 |20210303 10:00| @luotian-guthub  | |Board components deployed in K8s|  Board components deployed in K8s | |
 |20210414 10:00| @luotian-guthub  | |coming soon|   | |
-|20210512 10:00| @luotian-guthub  | |coming soon|   | |
+|20210512 10:00| @luotian-guthub  | |[Meeting_Notes_20210512](https://github.com/inspursoft/board/wiki/Meeting_Notes_20210512)|   | |
 
